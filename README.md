@@ -31,6 +31,7 @@ Download either packaged workbook and open it in Tableau. Both include their dat
 
 ## Accounting systems and SQL
 
+- [Python bank processing](accounting-systems/bank-processing/) · Apply checks and deposits to sample accounts and review an unmatched transaction.
 - [PostgreSQL financial analysis](sql-financial-analysis/) · Test journal balance, aging completeness and reconciliation to the general ledger.
 - [Accounts payable prototype](https://github.com/SanDAce07/ap-erp-simulation) · Explore a simulated invoice workflow with fictional records.
 
