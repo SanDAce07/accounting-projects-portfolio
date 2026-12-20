@@ -1,4 +1,7 @@
-# Audit Projects
+# Audit projects
+
+[Louisiana audit findings in Tableau](louisiana-audit-findings/) · [Receivables confirmation simulation](ar-confirmation-simulation/)
+
 
 Accounting and audit projects covering workpaper documentation, internal controls review, substantive testing support, and audit simulation exercises.
 

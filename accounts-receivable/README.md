@@ -4,7 +4,7 @@ Projects in this section focus on practical AR workflows, customer balances, pay
 
 ## Active Projects
 - [AR Aging Dashboard](./ar-aging-dashboard/README.md)
-  Excel-style aging analysis project with invoice-level data, aging buckets, and management reporting.
+  Interactive Tableau aging analysis project with invoice-level data, aging buckets, and management reporting.
 - [Cash Application Tracker](./cash-application-tracker/README.md)
   Formula-driven Excel project for payment matching, short pays, partial payments, overpayments, missing remittance, and unapplied cash.
 - [Bank Reconciliation Case Study](./bank-reconciliation-analyzer/README.md)

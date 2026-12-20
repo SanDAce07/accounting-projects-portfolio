@@ -1,19 +1,18 @@
-# AR Aging Dashboard
+# Accounts receivable aging in Tableau
 
-![AR Aging dashboard preview](../../docs/previews/ar-aging-dashboard.png)
+[Download the Tableau workbook](ar-aging.twbx?raw=true) · [View invoice data](aged_invoice_detail_asof_2026-06-30.csv)
 
-An accounts receivable project designed to show practical skills in invoice tracking, aging analysis, customer concentration review, and management reporting.
+**Preview with the 90+ day bucket selected**
 
-## Project Goal
-Build a recruiter-friendly AR project that demonstrates how I can:
-- organize invoice-level data
-- classify balances into aging buckets
-- summarize overdue exposure by customer
-- support cash flow visibility and collection follow-up
-- present accounting information in a clear dashboard format
+![Tableau dashboard of open balances and aging buckets](tableau.png)
 
-## Project Scenario
-This project simulates a small portfolio of customer invoices with different issue dates, due dates, statuses, and balances. The goal is to turn raw invoice data into a usable aging dashboard for review by accounting or management.
+Which invoices should collections review first? Open the packaged workbook in Tableau and select an aging bucket. Compare the five largest overdue balances, then use invoice detail to identify the records behind each total. Check the exceptions before contacting a customer.
+
+This simulation uses sample invoices as of June 30, 2026.
+
+## Supporting Excel analysis
+
+The original workbook preserves the formulas and reconciliation checks behind the aging schedule.
 
 ## Completed Deliverables
 - invoice-level aging dataset
